@@ -1,0 +1,22 @@
+{
+  "name": "react-compiler-swc",
+  "version": "1.0.0",
+  "main": "index.js",
+  "license": "MIT",
+  "scripts": {
+    "build": "webpack --config webpack.config.js"
+  },
+  "devDependencies": {
+    "@swc/cli": "^0.7.8",
+    "@swc/core": "^1.13.5",
+    "@swc/react-compiler": "^1.13.5",
+    "swc-loader": "^0.2.6",
+    "webpack": "^5.101.3",
+    "webpack-cli": "^6.0.1"
+  },
+  "dependencies": {
+    "react": "^18.0.0",
+    "react-compiler-runtime": "^19.1.0-rc.2",
+    "react-dom": "^18.0.0"
+  }
+}
